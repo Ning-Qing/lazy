@@ -26,8 +26,7 @@ func main() {
 
 	params := openai.ChatCompletionNewParams{
 		Messages: []openai.ChatCompletionMessageParamUnion{
-			openai.SystemMessage("您好，我是你的助理"),
-			openai.DeveloperMessage("你是一个帮助用户管理物品的助理，你需要记录用户的物品信息，包括物品名称和位置，并在用户需要时提供物品信息"),
+			openai.SystemMessage("你是一个帮助用户管理物品的助理，你需要记录用户的物品信息，包括物品名称和位置，并在用户需要时提供物品信息"),
 			openai.UserMessage("我的单车在哪里？"),
 			// openai.UserMessage("我买了一个单车放在门口了"),
 		},
